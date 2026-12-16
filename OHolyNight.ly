@@ -33,7 +33,8 @@
     {\key a \major \transposition bes \transpose bes c \relative g{
     g'2. r|r1.|g4 d'8 d4 g8 e2.| b g'4.~g4 a,8|g4. b4 c8 d4. c8 b a|
     g4.  b a g |r2. r4. b4.| d4.~4. e c|b2. d4. (cis)| fis4. d4 e8 fis4. g4 fis8|
-    b2. r2
+    b2. r4. r4 d,8| 4. (e) a, (d)| e4 (d8) g4 (b,8) e4. (d4) 8|4. (e) a, (d)| e4 (d8) g4 (b,8) d2.|
+    g2.~4. fis 4 e8|fis2.~4.~4 8| a2.~4 e8 4 8|g2.~g4.~4 8| 
     }
     }
     
